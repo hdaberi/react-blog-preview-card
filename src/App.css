@@ -56,7 +56,6 @@
 .blog-card .card-body__title {
     font-size: var(--font-size-title);
     cursor: pointer;
-    transition: var(--transition-fast);
 }
 
 .blog-card .card-body__title:hover,
@@ -85,4 +84,11 @@
 
 .publisher-info .publisher-userName {
     font-weight: var(--font-weight-extra-bold);
+}
+
+/* Animate only for users who have not asked the OS to reduce motion. */
+@media (prefers-reduced-motion: no-preference) {
+    .blog-card .card-body__title {
+        transition: var(--transition-fast);
+    }
 }
